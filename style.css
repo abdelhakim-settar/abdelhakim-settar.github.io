@@ -46,3 +46,52 @@
 .traffic-countries p{font-size:.85rem}
 .traffic-countries iframe{display:block;width:100%;height:650px;border:1px solid var(--line,#d4dfe5);border-radius:.5rem;background:#fff}
 @media(max-width:600px){.site-traffic{grid-template-columns:1fr}.traffic-countries iframe{height:650px}}
+
+.doctoral-section{scroll-margin-top:8rem;margin-top:4rem}
+.doctoral-card{border:1px solid #dce5eb;border-radius:1.25rem;background:#fff;margin:1.5rem 0 2rem;padding:1.75rem;scroll-margin-top:8rem}
+.doctoral-card-top{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:.875rem;color:#526b7b}
+.doctoral-status{display:inline-block;background:#edf1f4;color:#304956;padding:.3rem .7rem;border-radius:2rem}
+.doctoral-status.is-ongoing{background:#deefea;color:#185a4a}
+.content .doctoral-card h3,.doctoral-card h3{font-size:1.6rem;line-height:1.35;letter-spacing:-.025em;margin:1rem 0 .5rem}
+.content .doctoral-card .doctoral-title,.doctoral-card .doctoral-title{font-size:1.125rem;line-height:1.6;color:#233b48}
+.doctoral-role{font-weight:600;font-size:.875rem;color:#365969}
+.doctoral-institution{font-size:.875rem!important;color:#526b7b;line-height:1.65}
+.doctoral-facts{font-size:.9375rem;line-height:1.7;margin:1.2rem 0}
+.doctoral-facts>div{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:.6rem 0;border-top:1px solid #e5ebef}
+.doctoral-facts dt{font-weight:600;color:#344f60}
+.doctoral-facts dd{margin:0;min-width:0}
+.doctoral-facts a,.doctoral-record-link a,.doctoral-papers a,.doctoral-jury a{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#b1c4cf}
+.doctoral-summary h4,.doctoral-connection h4{font-size:1rem;line-height:1.5;margin:1.25rem 0 .4rem;font-weight:600}
+.content .doctoral-summary p,.content .doctoral-connection p,.doctoral-summary p,.doctoral-connection p{font-size:1rem;line-height:1.8;margin:.5rem 0 1rem}
+.doctoral-connection{border-left:3px solid #577f98;padding-left:1rem;margin-top:1rem}
+.doctoral-axes,.doctoral-quick-links{display:flex;gap:.75rem;flex-wrap:wrap;margin:1rem 0}
+.doctoral-axes a,.doctoral-quick-links a{display:inline-block;border:1px solid #ccdbe3;border-radius:.55rem;padding:.55rem .8rem;font-size:.875rem;line-height:1.6;background:#f4f7f9}
+.doctoral-axes a:hover,.doctoral-quick-links a:hover{background:#e6eef3;border-color:#829eaf}
+.doctoral-source-note{font-size:.8125rem!important;color:#587080}
+.doctoral-record-link{font-size:.875rem;margin:1.4rem 0 0}
+.doctoral-papers{margin:1.3rem 0;font-size:.875rem;line-height:1.8}
+.doctoral-papers summary{cursor:pointer;font-weight:600}
+.doctoral-papers li{margin:.6rem 0}
+.doctoral-group-title{font-size:1.35rem!important;margin-top:2rem}
+.doctoral-jury-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.doctoral-jury{border:1px solid #dce5eb;border-radius:1rem;padding:1.4rem;background:#fff;min-width:0}
+.doctoral-jury>div{display:flex;gap:.5rem;flex-direction:column}
+.doctoral-jury-date{font-size:.875rem;color:#526b7b}
+.content .doctoral-jury h3{font-size:1.3rem;margin:1rem 0 .5rem}
+.content .doctoral-jury p{font-size:.9375rem;line-height:1.75}
+.doctoral-jury>a{font-size:.875rem}
+.doctoral-home{border-top:1px solid #dce5eb}
+.hdr-intro{display:grid;grid-template-columns:minmax(220px,.65fr) 1.35fr;gap:3rem;align-items:start;margin:2.5rem 0 4rem}
+.hdr-cover{margin:0;border:1px solid #dce5eb;box-shadow:0 12px 40px #223e5010;background:#fff}
+.hdr-cover img{display:block;width:100%;height:auto}
+.hdr-intro h2,.hdr-themes h2,.hdr-jury h2{font-size:2rem;line-height:1.3;letter-spacing:-.04em}
+.hdr-intro p,.hdr-themes p,.hdr-jury li{font-size:1rem;line-height:1.8}
+.hdr-intro .doctoral-facts>div{grid-template-columns:6rem 1fr}
+.hdr-actions{gap:.75rem}
+.hdr-theme-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1.5rem 0}
+.hdr-theme-grid>article{border:1px solid #dce5eb;border-radius:1rem;padding:1.5rem}
+.hdr-theme-grid h3{font-size:1.35rem;line-height:1.5;margin:0 0 .75rem}
+.hdr-theme-grid a{font-size:.9375rem;text-decoration:underline;text-underline-offset:.2em}
+.hdr-jury{margin-top:3rem;padding-top:2rem;border-top:1px solid #dce5eb}
+.hdr-jury ul{padding-left:1.3rem}
+@media(max-width:760px){.doctoral-jury-grid,.hdr-theme-grid,.hdr-intro{grid-template-columns:1fr}.hdr-intro{gap:2rem}.hdr-cover{max-width:340px}.doctoral-card{padding:1.25rem}.doctoral-facts>div,.hdr-intro .doctoral-facts>div{grid-template-columns:1fr;gap:.15rem}.doctoral-card-top{align-items:flex-start}.doctoral-section{margin-top:3rem}.doctoral-quick-links a{width:100%}}

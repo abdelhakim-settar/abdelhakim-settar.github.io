@@ -1,0 +1,479 @@
+{
+  "verified_at": "2026-11-26",
+  "person_url": "https://theses.fr/230110509",
+  "source_note": "Public theses.fr records, institutional records, author-provided research and supervision records, and author confirmations. Abstracts are concise research overviews; thematic connections are editorial descriptions by the site author.",
+  "own_phd": {
+    "id": "doctorat-settar",
+    "name": "Abdelhakim SETTAR",
+    "nnt": "2016BELF0291",
+    "title": {
+      "en": "Heat and mass transfer analysis on multifunctional exchanger in presence of catalytic reaction",
+      "fr": "Etude des transferts thermique et massique au sein d'un échangeur multifonctionnel en présence d'une réaction catalytique"
+    },
+    "defended_on": "28/05/2016",
+    "institution": {
+      "fr": "UTBM · Belfort, France / USTHB · Alger, Algérie",
+      "en": "UTBM · Belfort, France / USTHB · Algiers, Algeria"
+    },
+    "directors": [
+      {
+        "name": "Saïd ABBOUDI",
+        "url": "https://theses.fr/033420645"
+      },
+      {
+        "name": "Rachid NEBBALI",
+        "url": "https://theses.fr/23011069X"
+      },
+      {
+        "name": "Brahim MADANI",
+        "url": "https://theses.fr/230154727"
+      }
+    ],
+    "notice_url": "https://theses.fr/2016BELF0291",
+    "degree": {
+      "fr": "Doctorat en sciences pour l’ingénieur · Cotutelle internationale UTBM–USTHB",
+      "en": "PhD in engineering sciences · Joint doctoral programme, UTBM–USTHB"
+    },
+    "summary": {
+      "fr": "Étude du vaporeformage du méthane dans un réacteur à parois catalytiques : distribution du catalyseur, insertion de mousses métalliques et couplage entre cinétique, transferts de chaleur et de matière. La modélisation par volumes finis est complétée par un dispositif expérimental et une méthode inverse d’estimation du flux thermique. Dans les configurations étudiées, le gain de conversion du méthane atteint environ 44,6 % par rapport à la configuration classique.",
+      "en": "Methane steam reforming in a wall-coated catalytic reactor, examining catalyst distribution, metal-foam insertion and coupled kinetics, heat and mass transfer. Finite-volume modelling is combined with an experimental setup and inverse heat-flux estimation. For the configurations investigated, methane conversion improves by approximately 44.6% relative to the conventional configuration."
+    },
+    "axis_links": [
+      {
+        "anchor": "reactions-gazeuses",
+        "fr": "Axe 1 · Procédés H₂",
+        "en": "Theme 1 · H₂ processes"
+      },
+      {
+        "anchor": "methodes",
+        "fr": "Expérimentation et méthodes inverses",
+        "en": "Experiments and inverse methods"
+      }
+    ],
+    "connection": {
+      "fr": "Ces travaux constituent le point de départ de mes recherches sur l’intensification des réacteurs catalytiques et la confrontation entre mesures et modèles.",
+      "en": "This work underpins my research on catalytic-reactor intensification and comparison of measurements with models."
+    },
+    "funding": null,
+    "publications": [
+      "10.1016/j.ijhydene.2015.04.100",
+      "10.1051/meca/2015035",
+      "10.1007/s00231-017-2131-3"
+    ]
+  },
+  "supervisions": [
+    {
+      "id": "mohammed-tahar-zarif",
+      "name": "Mohammed Tahar ZARIF",
+      "status": "ongoing",
+      "started_on": "2025-01",
+      "title": {
+        "fr": "Évaluation expérimentale et numérique des performances thermiques et hydrodynamiques d’un échangeur de chaleur à base de matériaux bio-composites",
+        "en": "Experimental and numerical assessment of the thermal and hydrodynamic performance of a biocomposite heat exchanger"
+      },
+      "institution": {
+        "fr": "USTHB · LTPMP · Alger, Algérie / Collaboration PRISME, France",
+        "en": "USTHB · LTPMP · Algiers, Algeria / PRISME collaboration, France"
+      },
+      "directors": [
+        {
+          "name": "Rachid NEBBALI",
+          "url": "https://theses.fr/23011069X"
+        }
+      ],
+      "role": {
+        "fr": "Codirection de thèse",
+        "en": "PhD co-director"
+      },
+      "co_directors": [
+        {
+          "name": "Abdelhakim SETTAR",
+          "url": "https://theses.fr/230110509"
+        }
+      ],
+      "funding": {
+        "fr": "Bourse de doctorat · Algérie",
+        "en": "Doctoral scholarship · Algeria"
+      },
+      "summary": {
+        "fr": "Conception, fabrication et étude d’échangeurs de chaleur en biocomposites. Le projet associe essais thermiques et hydrodynamiques, instrumentation et modélisation CFD pour rechercher un compromis entre efficacité thermique, pertes de charge et empreinte environnementale. L’ajout de charges conductrices et la tenue mécanique sont également étudiés. Les mesures et les simulations servent à analyser puis améliorer les performances des prototypes.",
+        "en": "Design, fabrication and investigation of biocomposite heat exchangers. The project combines thermal and hydrodynamic experiments, instrumentation and CFD to balance heat-transfer performance, pressure losses and environmental footprint. Conductive fillers and mechanical integrity are also investigated. Measurements and simulations support analysis and improvement of prototype performance."
+      },
+      "axis_links": [
+        {
+          "anchor": "degradation",
+          "fr": "Axe 2 · Matériaux pour applications thermiques",
+          "en": "Theme 2 · Materials for thermal applications"
+        },
+        {
+          "anchor": "transferts",
+          "fr": "Transversal · Transferts et CFD",
+          "en": "Cross-cutting · Transport and CFD"
+        }
+      ],
+      "connection": {
+        "fr": "Prolongement de l’axe 2 vers les applications des biocomposites aux échangeurs, en mobilisant les méthodes expérimentales et numériques sur les transferts couplés.",
+        "en": "An extension of Theme 2 to biocomposite heat-exchanger applications, using experimental and numerical methods for coupled transport."
+      },
+      "notice_url": "https://ltpmp.usthb.dz/",
+      "notice_label": {
+        "fr": "Laboratoire d’accueil · LTPMP, USTHB",
+        "en": "Host laboratory · LTPMP, USTHB"
+      },
+      "publications": []
+    },
+    {
+      "id": "safia-harrat",
+      "name": "Safia HARRAT",
+      "status": "defended",
+      "defended_on": "24/11/2024",
+      "title": {
+        "fr": "Synthèse et caractérisation de composés intermétalliques nanostructurés pour le stockage et la conversion de l’hydrogène",
+        "en": "Synthesis and characterisation of nanostructured intermetallic compounds for hydrogen storage and conversion"
+      },
+      "institution": {
+        "fr": "Université Frères Mentouri Constantine 1 · Département de physique · Constantine, Algérie",
+        "en": "Université Frères Mentouri Constantine 1 · Department of Physics · Constantine, Algeria"
+      },
+      "directors": [
+        {
+          "name": "Mounir SAHLI",
+          "url": "https://theses.fr/277610222"
+        },
+        {
+          "name": "Khaled CHETEHOUNA",
+          "url": "https://theses.fr/167608347"
+        }
+      ],
+      "role": {
+        "fr": "Co-encadrement · 25 %",
+        "en": "Co-supervision · 25%"
+      },
+      "funding": {
+        "fr": "Bourse de doctorat · Algérie",
+        "en": "Doctoral scholarship · Algeria"
+      },
+      "summary": {
+        "fr": "Travaux expérimentaux sur des matériaux nanostructurés destinés au stockage solide de l’hydrogène. Les publications associées portent sur la synthèse et la caractérisation de nanocomposites ternaires à base de Mg, Zn et Co, ainsi que sur la capacité de stockage d’un alliage hydrure métallique. Les études relient élaboration, propriétés des matériaux et comportement vis-à-vis de l’hydrogène.",
+        "en": "Experimental work on nanostructured materials for solid-state hydrogen storage. Associated publications address the synthesis and characterisation of ternary Mg–Zn–Co nanocomposites and the storage capacity of a metal-hydride alloy, linking material preparation, properties and hydrogen-storage behaviour."
+      },
+      "summary_note": {
+        "fr": "Synthèse des travaux établie à partir des publications associées.",
+        "en": "Research overview based on the associated publications."
+      },
+      "contribution": {
+        "fr": "Caractérisation des matériaux et analyse des résultats expérimentaux.",
+        "en": "Material characterisation and analysis of experimental results."
+      },
+      "axis_links": [
+        {
+          "anchor": "reactions-gazeuses",
+          "fr": "Thématique hydrogène · Extension au stockage",
+          "en": "Hydrogen research · Extension to storage"
+        },
+        {
+          "anchor": "methodes",
+          "fr": "Caractérisation des matériaux",
+          "en": "Material characterisation"
+        }
+      ],
+      "connection": {
+        "fr": "Prolongement de la thématique hydrogène vers le stockage solide, avec un lien transversal aux relations entre structure et propriétés des matériaux.",
+        "en": "An extension of hydrogen research towards solid-state storage, with a cross-cutting connection to material structure–property relationships."
+      },
+      "notice_url": "https://fac.umc.edu.dz/fse/assets/img/PV-CSF-94.pdf",
+      "notice_label": {
+        "fr": "Document institutionnel · Université de Constantine",
+        "en": "Institutional record · University of Constantine"
+      },
+      "publications": [
+        "10.1016/j.ijhydene.2023.06.209",
+        "10.1016/j.ijhydene.2024.06.055"
+      ]
+    },
+    {
+      "id": "asih-melati",
+      "name": "Asih MELATI",
+      "nnt": "2023ISAB0013",
+      "title": {
+        "en": "Development, Physico-chemical characterisation and Thermal Degradation of new bio-based materials.",
+        "fr": "Développement, caractérisation physico-chimique et dégradation thermique de nouveaux matériaux d'origine biologique."
+      },
+      "defended_on": "26/10/2023",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Khaled CHETEHOUNA",
+          "url": "https://theses.fr/167608347"
+        },
+        {
+          "name": "Mounir SAHLI",
+          "url": "https://theses.fr/277610222"
+        }
+      ],
+      "notice_url": "https://theses.fr/2023ISAB0013",
+      "status": "defended",
+      "started_on": "2020-11-20",
+      "role": {
+        "fr": "Co-encadrement · 50 %",
+        "en": "Co-supervision · 50%"
+      },
+      "funding": {
+        "fr": "Bourse MoRA–France · Indonésie / Groupe INSA",
+        "en": "MoRA–France scholarship · Indonesia / Groupe INSA"
+      },
+      "summary": {
+        "fr": "Élaboration de biocomposites à fibres de bambou ou de bananier et résine biosourcée, puis étude de leur stabilité thermique et de leur comportement au feu. La démarche associe ATG, identification cinétique, calorimétrie au cône et analyses microstructurales. Les effets d’un revêtement intumescent et de charges SiC sont étudiés pour améliorer la protection thermique.",
+        "en": "Development of bamboo- or banana-fibre biocomposites with bio-based resin, followed by investigation of thermal stability and fire behaviour. The approach combines TGA, kinetic identification, cone calorimetry and microstructural analysis. Intumescent coatings and SiC fillers are investigated to improve thermal protection."
+      },
+      "contribution": {
+        "fr": "Mise au point expérimentale, fabrication des biocomposites, caractérisation thermique et analyse cinétique.",
+        "en": "Experimental development, biocomposite fabrication, thermal characterisation and kinetic analysis."
+      },
+      "axis_links": [
+        {
+          "anchor": "degradation",
+          "fr": "Axe 2 · Biocomposites et cinétique",
+          "en": "Theme 2 · Biocomposites and kinetics"
+        }
+      ],
+      "connection": {
+        "fr": "Contribution directe à l’axe consacré à la dégradation thermique des biocomposites et aux mécanismes de transformation solide–gaz.",
+        "en": "A direct contribution to the theme on biocomposite thermal degradation and solid–gas transformation mechanisms."
+      },
+      "publications": [
+        "10.1002/fam.3181",
+        "10.1002/app.54430"
+      ]
+    },
+    {
+      "id": "nsidibe-sunday",
+      "name": "Nsidibe SUNDAY",
+      "nnt": "2023ISAB0005",
+      "title": {
+        "en": "Numerical Investigation of Multiphase Flow in Horizontal and Inclined Flowlines",
+        "fr": "Étude numérique de l'écoulement multiphasique dans les conduites horizontales et inclinées"
+      },
+      "defended_on": "23/03/2023",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Nicolas GASCOIN",
+          "url": "https://theses.fr/113965958"
+        }
+      ],
+      "notice_url": "https://theses.fr/2023ISAB0005",
+      "status": "defended",
+      "started_on": "2019-12-03",
+      "role": {
+        "fr": "Co-encadrement · 40 %",
+        "en": "Co-supervision · 40%"
+      },
+      "funding": {
+        "fr": "Petroleum Technology Development Fund (PTDF) · Nigéria",
+        "en": "Petroleum Technology Development Fund (PTDF) · Nigeria"
+      },
+      "summary": {
+        "fr": "Développement de modèles CFD tridimensionnels d’écoulements diphasiques gaz–liquide et huile–eau dans des conduites horizontales et inclinées. Le solveur interFoam d’OpenFOAM est adapté pour intégrer des modèles de turbulence et l’équation d’énergie. Les régimes d’écoulement, pertes de pression et échanges thermiques sont confrontés à des données expérimentales de la littérature ; une analyse de sensibilité complète l’étude.",
+        "en": "Development of three-dimensional CFD models for gas–liquid and oil–water flows in horizontal and inclined pipelines. OpenFOAM’s interFoam solver is extended with turbulence models and an energy equation. Predicted flow regimes, pressure losses and heat transfer are compared with published experimental data, complemented by sensitivity analysis."
+      },
+      "contribution": {
+        "fr": "Développement de code de calcul, modélisation thermo-hydrodynamique et analyse des résultats.",
+        "en": "Solver development, thermo-hydrodynamic modelling and result analysis."
+      },
+      "axis_links": [
+        {
+          "anchor": "transferts",
+          "fr": "Transversal · Hydrodynamique et transferts",
+          "en": "Cross-cutting · Hydrodynamics and transport"
+        },
+        {
+          "anchor": "methodes",
+          "fr": "CFD · OpenFOAM",
+          "en": "CFD · OpenFOAM"
+        }
+      ],
+      "connection": {
+        "fr": "Contribution méthodologique transversale : écoulements multiphasiques, transferts couplés et validation des modèles numériques.",
+        "en": "A cross-cutting methodological contribution in multiphase flow, coupled transport and numerical-model validation."
+      },
+      "publications": []
+    },
+    {
+      "id": "guillaume-dugast",
+      "name": "Guillaume DUGAST",
+      "nnt": "2020ISAB0006",
+      "title": {
+        "en": "Morphological evolution of thermal protection system",
+        "fr": "Évolution morphologique de protection thermique"
+      },
+      "defended_on": "04/09/2020",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Khaled CHETEHOUNA",
+          "url": "https://theses.fr/167608347"
+        },
+        {
+          "name": "Nicolas GASCOIN",
+          "url": "https://theses.fr/113965958"
+        }
+      ],
+      "notice_url": "https://theses.fr/2020ISAB0006",
+      "status": "defended",
+      "role": {
+        "fr": "Co-encadrement · 25 %",
+        "en": "Co-supervision · 25%"
+      },
+      "funding": {
+        "fr": "Convention CIFRE · ANRT / MBDA France",
+        "en": "CIFRE industrial PhD agreement · ANRT / MBDA France"
+      },
+      "summary": {
+        "fr": "Caractérisation et modélisation de composites à matrice silicone utilisés pour la protection thermique en aéronautique. Les travaux étudient l’influence des fibres de carbone et des charges de carbure de silicium sur la dégradation et les propriétés thermophysiques. Ils associent thermogravimétrie, identification cinétique, mesures des propriétés et analyse de sensibilité des modèles.",
+        "en": "Characterisation and modelling of silicone-matrix composites for aerospace thermal protection. The work examines how carbon fibres and silicon-carbide fillers affect degradation and thermophysical properties, combining thermogravimetry, kinetic identification, property measurements and model sensitivity analysis."
+      },
+      "contribution": {
+        "fr": "Contribution à l’analyse des résultats, à la caractérisation thermophysique et à la valorisation des travaux expérimentaux et numériques.",
+        "en": "Contribution to result analysis, thermophysical characterisation and dissemination of experimental and numerical work."
+      },
+      "axis_links": [
+        {
+          "anchor": "degradation",
+          "fr": "Axe 2 · Dégradation thermique des matériaux",
+          "en": "Theme 2 · Material thermal degradation"
+        }
+      ],
+      "connection": {
+        "fr": "Étude des transformations solide–gaz et des relations entre dégradation, propriétés du composite et transferts thermiques.",
+        "en": "Solid–gas transformations and relationships between degradation, composite properties and heat transfer."
+      },
+      "publications": [
+        "10.1016/j.tca.2020.178563"
+      ]
+    }
+  ],
+  "juries": [
+    {
+      "id": "asih-melati",
+      "name": "Asih MELATI",
+      "nnt": "2023ISAB0013",
+      "title": {
+        "en": "Development, Physico-chemical characterisation and Thermal Degradation of new bio-based materials.",
+        "fr": "Développement, caractérisation physico-chimique et dégradation thermique de nouveaux matériaux d'origine biologique."
+      },
+      "defended_on": "26/10/2023",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Khaled CHETEHOUNA",
+          "url": "https://theses.fr/167608347"
+        },
+        {
+          "name": "Mounir SAHLI",
+          "url": "https://theses.fr/277610222"
+        }
+      ],
+      "notice_url": "https://theses.fr/2023ISAB0013",
+      "role": {
+        "fr": "Co-encadrant · Membre du jury",
+        "en": "Co-supervisor · Jury member"
+      }
+    },
+    {
+      "id": "nsidibe-sunday",
+      "name": "Nsidibe SUNDAY",
+      "nnt": "2023ISAB0005",
+      "title": {
+        "en": "Numerical Investigation of Multiphase Flow in Horizontal and Inclined Flowlines",
+        "fr": "Étude numérique de l'écoulement multiphasique dans les conduites horizontales et inclinées"
+      },
+      "defended_on": "23/03/2023",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Nicolas GASCOIN",
+          "url": "https://theses.fr/113965958"
+        }
+      ],
+      "notice_url": "https://theses.fr/2023ISAB0005",
+      "role": {
+        "fr": "Co-encadrant · Membre du jury",
+        "en": "Co-supervisor · Jury member"
+      }
+    },
+    {
+      "id": "madiha-rashid",
+      "name": "Madiha RASHID",
+      "nnt": "2022ISAB0004",
+      "title": {
+        "en": "Small and medium scale experimental study of the fire behavior of green composite biomaterials",
+        "fr": "Étude expérimentale à petite et à moyenne échelles du comportement au feu de biomatériaux composites verts"
+      },
+      "defended_on": "02/03/2022",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Khaled CHETEHOUNA",
+          "url": "https://theses.fr/167608347"
+        },
+        {
+          "name": "Nicolas GASCOIN",
+          "url": "https://theses.fr/113965958"
+        }
+      ],
+      "notice_url": "https://theses.fr/2022ISAB0004",
+      "role": {
+        "fr": "Examinateur",
+        "en": "Examiner"
+      }
+    },
+    {
+      "id": "guillaume-dugast",
+      "name": "Guillaume DUGAST",
+      "nnt": "2020ISAB0006",
+      "title": {
+        "en": "Morphological evolution of thermal protection system",
+        "fr": "Évolution morphologique de protection thermique"
+      },
+      "defended_on": "04/09/2020",
+      "institution": {
+        "fr": "INSA Centre Val de Loire · PRISME · Bourges, France",
+        "en": "INSA Centre Val de Loire · PRISME · Bourges, France"
+      },
+      "directors": [
+        {
+          "name": "Khaled CHETEHOUNA",
+          "url": "https://theses.fr/167608347"
+        },
+        {
+          "name": "Nicolas GASCOIN",
+          "url": "https://theses.fr/113965958"
+        }
+      ],
+      "notice_url": "https://theses.fr/2020ISAB0006",
+      "role": {
+        "fr": "Co-encadrant · Participation au jury",
+        "en": "Co-supervisor · Participation in the defence jury"
+      }
+    }
+  ]
+}
