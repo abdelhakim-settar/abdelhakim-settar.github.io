@@ -1,0 +1,57 @@
+{
+  "verified_at": "2026-11-26",
+  "source_note": "Associations checked against author-provided Google Scholar export, publication authors and supervision records. Poster included as COM; chapter and conference duplicates are not counted twice. Historical supervision output totals have a distinct scope. Missing Radu/Criesta references await identification.",
+  "masters": {
+    "dosseh": {
+      "name": "Dosseh",
+      "publications": [
+        "10.1155/mse/1079815",
+        "10.1063/5.0329910"
+      ]
+    },
+    "belaati": {
+      "name": "Belaati",
+      "publications": [
+        "10.3390/hydrogen7010043"
+      ]
+    },
+    "elarfaoui": {
+      "name": "Elarfaoui",
+      "publications": [
+        "10.1016/j.tsep.2024.102490",
+        "title:Optimal Design of Methane Reforming Reactor: Numerical Analysis of Two-and Three-Dimensional Microchannel-Type Reactors Using OpenFOAM"
+      ]
+    },
+    "alfano": {
+      "name": "Alfano",
+      "publications": [
+        "10.1007/978-3-031-43934-6_14"
+      ]
+    },
+    "celentano": {
+      "name": "Celentano",
+      "publications": [
+        "10.1007/978-3-031-43934-6_42"
+      ]
+    },
+    "perazzo": {
+      "name": "Perazzo",
+      "publications": [
+        "10.1063/5.0163836",
+        "10.1002/er.8002"
+      ]
+    },
+    "radu": {
+      "name": "Radu",
+      "publications": [
+        "10.1615/jpormedia.2021035331"
+      ],
+      "source": "Author confirmation, 26 November 2026; output does not list the student as coauthor."
+    },
+    "criesta": {
+      "name": "Criesta",
+      "publications": [],
+      "source": "No identified reference. Historical overview mentions one conference contribution, but author recalls no publication; do not infer an association."
+    }
+  }
+}

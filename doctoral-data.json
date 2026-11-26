@@ -187,8 +187,12 @@
         "en": "Institutional record · University of Constantine"
       },
       "publications": [
+        "10.1016/j.ijhydene.2024.06.055",
         "10.1016/j.ijhydene.2023.06.209",
-        "10.1016/j.ijhydene.2024.06.055"
+        "title:Effect of Calcination Temperature on the Phase Composition, Morphology, Thermal proprieties of ternary nanocomposites Mg-Zn-Co oxide by Hydrothermal method for Solid Hydrogen Storage",
+        "10.1109/irec59750.2023.10389414",
+        "10.59287/icaens.993",
+        "title:Hydrothermal synthesis and photocatalytic activity evaluation of ternary metal oxide MgO/ZnO/Co3O4 nanocomposites"
       ]
     },
     {
@@ -245,8 +249,15 @@
         "en": "A direct contribution to the theme on biocomposite thermal degradation and solid–gas transformation mechanisms."
       },
       "publications": [
+        "10.1007/978-3-031-43934-6_14",
+        "10.1007/s10973-024-13624-4",
+        "10.1177/08927057231176431",
+        "10.1002/app.54430",
         "10.1002/fam.3181",
-        "10.1002/app.54430"
+        "title:Kinetic analysis using isoconversional methods and fitting model of fire retardant coated on banana biocomposite reinforced by silicon carbide",
+        "10.1615/ichmt.2022.conv22.500",
+        "title:Thermal Characterization of a Green-Poxy Resin-Based BioComposite Reinforced with Banana Leaf Fibres for Transportation Applications",
+        "hal-03455280"
       ]
     },
     {
@@ -303,7 +314,14 @@
         "fr": "Contribution méthodologique transversale : écoulements multiphasiques, transferts couplés et validation des modèles numériques.",
         "en": "A cross-cutting methodological contribution in multiphase flow, coupled transport and numerical-model validation."
       },
-      "publications": []
+      "publications": [
+        "10.1615/ichmt.2022.conv22.210",
+        "10.1063/5.0162062",
+        "10.1002/ceat.202200378",
+        "10.1016/j.petsci.2022.10.008",
+        "10.1016/j.csite.2022.102465",
+        "10.3390/en14020458"
+      ]
     },
     {
       "id": "guillaume-dugast",
@@ -358,7 +376,8 @@
         "en": "Solid–gas transformations and relationships between degradation, composite properties and heat transfer."
       },
       "publications": [
-        "10.1016/j.tca.2020.178563"
+        "10.1016/j.tca.2020.178563",
+        "title:Determination of physicochemical properties for short fibers reinforced silicone composite and its thermal behavior using numerical simulation, International Conference on High-Speed Vehicle Science Technology-HiSST, Moscow-Russia"
       ]
     }
   ],
