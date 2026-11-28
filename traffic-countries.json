@@ -1,0 +1,25 @@
+{
+  "source": "https://abdelhakim-settar.goatcounter.com",
+  "start": "2026-11-17",
+  "end": "2026-11-28",
+  "updated_at": "2026-11-28T10:12:21.317667+00:00",
+  "total": 64,
+  "countries": [
+    {
+      "country": "FR",
+      "name": "France",
+      "count": 51
+    },
+    {
+      "country": "BR",
+      "name": "Brazil",
+      "count": 9
+    },
+    {
+      "country": "US",
+      "name": "United States",
+      "count": 4
+    }
+  ],
+  "note": "Country aggregates of GoatCounter visits across all site pages; not a count of distinct people. Flags: flagcdn.com / Flagpedia, based on Wikimedia Commons."
+}

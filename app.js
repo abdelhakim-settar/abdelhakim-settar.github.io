@@ -365,56 +365,117 @@ if (search && year) {
   });
 })();
 
-/* Public GoatCounter widget. Disabled until the owner creates and configures the account. */
+/* Public aggregate statistics and a browser-local GoatCounter opt-out. */
 (() => {
   'use strict';
   const widget = document.querySelector('[data-site-traffic]');
-  if (!widget || location.protocol !== 'https:') return;
+  if (!widget) return;
   const fr = document.documentElement.lang === 'fr';
   const text = (f, e) => fr ? f : e;
+  const requestedExclusion = location.hash === '#exclure-mes-visites';
+  let excluded = requestedExclusion;
+  let persistent = true;
+  try {
+    if (requestedExclusion) localStorage.setItem('skipgc', 't');
+    excluded = localStorage.getItem('skipgc') === 't' || requestedExclusion;
+  } catch (_) { persistent = false; }
+  const button = widget.querySelector('[data-traffic-optout]');
+  const status = widget.querySelector('[data-traffic-exclusion]');
+  function exclusionStatus() {
+    button.setAttribute('aria-pressed', String(excluded));
+    button.textContent = excluded ? text('Réautoriser le comptage', 'Allow counting again') : text('Ne pas compter mes visites', 'Exclude my visits');
+    status.textContent = excluded
+      ? (persistent ? text('Vos visites sont exclues sur ce navigateur.', 'Your visits are excluded in this browser.')
+                    : text('Cette visite est exclue. Le navigateur ne permet pas de mémoriser ce choix.', 'This visit is excluded. Your browser cannot save this choice.'))
+      : '';
+  }
+  exclusionStatus();
+  button.addEventListener('click', () => {
+    excluded = !excluded;
+    try {
+      if (excluded) localStorage.setItem('skipgc', 't');
+      else localStorage.removeItem('skipgc');
+      persistent = true;
+    } catch (_) { persistent = false; }
+    if (excluded && window.goatcounter) window.goatcounter.no_onload = true;
+    exclusionStatus();
+  });
+  if (requestedExclusion) {
+    const confirmation = document.createElement('p');
+    confirmation.className = 'traffic-optout-confirmation';
+    confirmation.setAttribute('role', 'status');
+    confirmation.textContent = status.textContent;
+    document.querySelector('main').prepend(confirmation);
+  }
   async function start() {
     const response = await fetch('/analytics-config.json', {credentials: 'omit'});
     if (!response.ok) return;
     const config = await response.json();
-    if (config.enabled !== true || config.site_hostname !== location.hostname ||
+    const preview = ['127.0.0.1', 'localhost'].includes(location.hostname);
+    const production = location.protocol === 'https:' && config.site_hostname === location.hostname;
+    if (config.enabled !== true || (!production && !preview) ||
         typeof config.site_code !== 'string' || !/^[a-z0-9][a-z0-9-]{1,59}$/.test(config.site_code)) return;
     const origin = `https://${config.site_code}.goatcounter.com`;
-    // Only public counter data is fetched. No API key belongs in this static site.
-    const script = document.createElement('script');
-    script.src = 'https://gc.zgo.at/count.js';
-    script.async = true;
-    script.dataset.goatcounter = origin + '/count';
-    document.head.append(script);
+    if (production && !excluded) {
+      const script = document.createElement('script');
+      script.src = 'https://gc.zgo.at/count.js';
+      script.async = true;
+      script.dataset.goatcounter = origin + '/count';
+      document.head.append(script);
+    }
     widget.querySelector('[data-traffic-dashboard]').href = origin;
-    const since = widget.querySelector('[data-traffic-since]');
+    const format = new Intl.NumberFormat(fr ? 'fr-FR' : 'en-GB');
     if (/^\d{4}-\d{2}-\d{2}$/.test(config.started_on)) {
       const date = new Date(config.started_on + 'T12:00:00Z');
-      if (!Number.isNaN(date.valueOf())) since.textContent = text('Depuis le ', 'Since ') +
+      widget.querySelector('[data-traffic-since]').textContent = text('Depuis le ', 'Since ') +
         date.toLocaleDateString(fr ? 'fr-FR' : 'en-GB', {day: 'numeric', month: 'long', year: 'numeric'});
     }
     widget.hidden = false;
-    const details = widget.querySelector('details');
-    details.addEventListener('toggle', () => {
-      if (!details.open || details.querySelector('iframe')) return;
-      const frame = document.createElement('iframe');
-      frame.src = origin + '/?hideui=1';
-      frame.title = text('Statistiques publiques des visites et des pays', 'Public visit and country statistics');
-      frame.loading = 'lazy';
-      frame.referrerPolicy = 'no-referrer';
-      details.append(frame);
-    });
     try {
-      const counterResponse = await fetch(origin + '/counter/TOTAL.json', {
-        credentials: 'omit', signal: AbortSignal.timeout(10000)
+      const result = await fetch('/traffic-countries.json', {credentials: 'omit', cache: 'no-cache', signal: AbortSignal.timeout(10000)});
+      if (!result.ok) throw new Error('Statistics unavailable');
+      const data = await result.json();
+      if (data.source !== origin || data.start !== config.started_on || !Array.isArray(data.countries) || data.countries.length > 260)
+        throw new Error('Invalid statistics');
+      const countries = data.countries.filter(c => typeof c.country === 'string' && /^(?:[A-Z]{2}|)$/.test(c.country) && Number.isSafeInteger(c.count) && c.count > 0);
+      if (countries.length !== data.countries.length || !Number.isSafeInteger(data.total) || data.total < 0 || countries.reduce((n, c) => n + c.count, 0) !== data.total)
+        throw new Error('Invalid totals');
+      const date = new Date(data.updated_at);
+      if (Number.isNaN(date.valueOf())) throw new Error('Invalid date');
+      widget.querySelector('[data-traffic-count]').textContent = format.format(data.total);
+      const list = widget.querySelector('[data-traffic-countries]');
+      const names = new Intl.DisplayNames([fr ? 'fr' : 'en'], {type: 'region'});
+      countries.forEach(c => {
+        const name = c.country ? names.of(c.country) : text('Pays non identifié', 'Unknown country');
+        const bubble = document.createElement('span');
+        bubble.className = 'country-bubble';
+        bubble.setAttribute('role', 'listitem');
+        bubble.setAttribute('aria-label', `${name} : ${format.format(c.count)} ${text('visites', 'visits')}`);
+        bubble.title = `${name} · ${format.format(c.count)} ${text('visites', 'visits')}`;
+        if (c.country) {
+          const flag = document.createElement('img');
+          flag.src = '/flags/' + c.country.toLowerCase() + '.svg';
+          flag.alt = '';
+          flag.width = 24;
+          flag.height = 18;
+          flag.loading = 'lazy';
+          bubble.append(flag);
+        }
+        const country = document.createElement('span');
+        country.className = 'country-name';
+        country.textContent = name;
+        const count = document.createElement('span');
+        count.className = 'country-count';
+        count.textContent = format.format(c.count);
+        bubble.append(country, count);
+        list.append(bubble);
       });
-      if (!counterResponse.ok) throw new Error('Counter unavailable');
-      const data = await counterResponse.json();
-      if (typeof data.count !== 'string' || !/^[\d\s,.\u00a0\u202f]+$/.test(data.count) || data.count.length > 32)
-        throw new Error('Invalid counter');
-      widget.querySelector('[data-traffic-count]').textContent = data.count;
+      widget.querySelector('[data-country-period]').textContent = text('Actualisation toutes les 6 h environ · ', 'Updated about every 6 hours · ') +
+        date.toLocaleString(fr ? 'fr-FR' : 'en-GB', {timeZone: 'Europe/Paris', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'});
     } catch (_) {
       widget.querySelector('[data-traffic-count]').textContent = text('Indisponible', 'Unavailable');
+      widget.querySelector('[data-country-period]').textContent = text('Consulter les statistiques sur GoatCounter.', 'View the statistics on GoatCounter.');
     }
   }
-  start().catch(() => { /* Leave the widget hidden when configuration cannot be read. */ });
+  start().catch(() => {});
 })();
